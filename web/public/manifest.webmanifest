@@ -1,0 +1,9 @@
+{
+  "name": "The Smart School",
+  "short_name": "Smart School",
+  "start_url": "/login",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#8A1D2F",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
